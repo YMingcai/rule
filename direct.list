@@ -10,3 +10,6 @@ DOMAIN-SUFFIX,yangmc.fun
 DOMAIN-SUFFIX,mtcq.top
 DOMAIN-SUFFIX,lillo.top
 DOMAIN-SUFFIX,netcarshow.com
+
+# IP匹配
+IP-CIDR,100.66.1.0/24,DIRECT
